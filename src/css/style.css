@@ -1,0 +1,121 @@
+body {
+    background: var(--bg);
+    min-height: 100vh;
+
+}
+
+.PrincipalConteudo {
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+.container {
+    position: relative;
+    background-color: transparent;
+    width: 95%;
+    height: 250px;
+    max-width: 750px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+    box-shadow: 10px 30px 20px 5px rgba(0, 0, 0, 0.2);
+}
+.container .Card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.inputBtn {
+    background: var(--input-bg);
+    width: 80%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 20px;
+    border: 1px solid var(--input-border);
+    box-shadow: 0px 5px 5px 2px rgba(0, 0, 0, 0.2);
+}
+
+.btn {
+    width: 200px;
+    height: 40px;
+    background-color: var(--btn);
+    border-radius: 20px;
+    border: 1px solid var(--btn-border);
+    box-shadow: 0px 5px 5px 2px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+.btn:hover {
+    background-color: var(--btn-hover);
+    color: var(--btn-hover-text);
+    box-shadow: 0px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.themeBtn {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--themeBtn-border);
+    box-shadow: var(--themeBtn-box-shadow);
+    color: var(--themeBtn-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: .3s;
+}
+.themeBtn:hover {
+    transform: rotate(180deg);
+    box-shadow: 0px 0px 16px 2px var(--themeBtn-glow);
+}
+
+.dark {
+    background: var(--bg);
+    color: var(--text);
+    border: var(--border);
+}
+
+.cardMain {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+.resultados {
+    width: 100%;
+    flex-wrap: wrap;
+}
+.ContainerResultados {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 12px;
+    cursor: pointer;
+    border-radius: 10%;
+    box-shadow: 0px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+.ContainerResultados img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;
+}

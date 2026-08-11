@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="src/css/rest.css">
+    <link rel="stylesheet" href="src/css/variavel.css">
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/responsive.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <title > Buscar Personagem </title>
+</head>
+
+<body>
+    <div class="PrincipalConteudo">
+        <header class="container">
+            <div class="Card">
+
+                <button id="themeBtn" class="themeBtn">
+                    <i data-lucide="moon"></i>
+                </button>
+
+                <h1 class="title" >Buscar
+                    Personagem</h1>
+                    <p>Encontre seu personagem de naruto favorito!</p>
+
+                <div class="inputBtn">
+                    <input type="text" id="pesquisa" placeholder="Buscar Nome">
+
+                    <button id="btn-buscar" class="btn">buscar</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="cardMain">
+        
+            <section id="resultados" class="resultados">
+                <div class="ContainerResultados">oi
+                    <h1 class="nometitulo"></h1>
+                </div>
+            </section>
+            
+        </main>
+
+    </div>
+
+
+</body>
+<script>lucide.createIcons();</script>
+<script src="js/themeBtn.js"></script>
+<script src="js/api.js"></script>
+<script src="js/sistema.js"></script>
+</html>

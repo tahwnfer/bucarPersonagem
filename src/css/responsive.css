@@ -1,0 +1,52 @@
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        height: 200px;
+        padding: 20px;
+    }
+
+    .container .Card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2px;
+    }
+
+    .inputBtn {
+        width: 80%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+    }
+};
+@media (max-width: 1024px) {
+    .container {
+        width: 70%;
+        max-width: 650px;
+        padding: 30px;
+    }
+
+    .container .Card {
+        display: flex;
+
+    }
+
+    .inputBtn {
+        width: 90%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+};
+
+@media (max-width: 2300px) {
+    .container {
+        max-width: 650px;
+        height: 100px;
+        padding: 40px;
+    }
+};
